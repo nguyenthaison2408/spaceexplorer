@@ -1,0 +1,31 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+Obj/
+UserSettings/
+*.pidb
+*.user
+*.suo
+*.tmp
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+
+# Rider / VSCode / JetBrains
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
